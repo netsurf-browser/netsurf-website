@@ -1,0 +1,157 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN"
+        "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+<title>NetSurf | Screenshot Gallery</title>
+<link rel="stylesheet" type="text/css" href="/netsurf.css">
+<link rel="icon" type="image/png" href="/webimages/favicon.png">
+</head>
+
+<body>
+<p class="banner"><a href="/"><img src="/netsurf.png" alt="NetSurf"></a></p>
+
+<div class="navigation">
+<div class="navsection">
+<ul>
+<li><a href="/about/">About NetSurf</a>
+<ul>
+<li><a href="/about/news">News</a></li>
+<li><a href="/about/screenshots/">Screenshots</a></li>
+<li><a href="/about/team">Team</a></li>
+<li><a href="/about/awards">Awards</a></li>
+<li><a href="/about/licence">Licence</a></li>
+<li><a href="/about/thanks">Thanks</a></li>
+</ul>
+</li>
+<li><a href="/downloads/">Downloads</a></li>
+<li><a href="/documentation/">Documentation</a></li>
+<li><a href="/developers/">Development area</a></li>
+<li><a href="/webmasters/">Webmaster area</a></li>
+<li><a href="/contact/">Contact</a></li>
+</ul>
+</div>
+
+<div class="navsection">
+<ul class="languages">
+<!--<li><a href="index.de">Deutsch</a></li>-->
+<li>English</li>
+<!--<li><a href="index.fr">Français</a></li>-->
+<!--<li><a href="index.nl">Nederlands</a></li>-->
+</ul>
+</div>
+
+<div class="navsection">
+<ul class="sitelinks">
+<li><a href="http://wiki.netsurf-browser.org/">Development wiki</a></li>
+<li><a href="http://source.netsurf-browser.org/">SVN repository viewer</a></li>
+</ul>
+</div>
+
+</div>
+
+<div class="content">
+
+<p class="breadcrumbs"><a href="/">Home</a> » <a href="/about/">About NetSurf</a> » Screenshots</p>
+
+<h1>Screenshot Gallery</h1>
+
+<p>NetSurf is available for various platforms.</p>
+
+<ul>
+<li><a href="#riscos">RISC OS</a></li>
+<li><a href="#gtk">GTK (e.g. Linux, BSDs, etc...)</a></li>
+<li><a href="#macosx">Mac OS X</a></li>
+<li><a href="#amigaos">AmigaOS 4</a></li>
+<li><a href="#framebuffer">Framebuffer</a></li>
+<li><a href="#haiku">Haiku &amp; BeOS</a></li>
+<li><a href="#windows">Windows</a></li>
+<li><a href="#atari">Atari OS</a></li>
+</ul>
+
+<h2 id="riscos">RISC OS</h2>
+
+<p>The NetSurf project started out on RISC OS in 2002. Since then, it has gone on to become the platform's premier browser.</p>
+
+<ul class="screenshotgallery">
+<li><a href="images/riscos-bbc.png"><img alt="" src="images/riscosthumb-bbc.png"></a> <span><a href="http://www.bbc.co.uk/">BBC</a></span></li>
+<li><a href="images/riscos-netsurf.png"><img alt="" src="images/riscosthumb-netsurf.png"></a> <span><a href="http://www.netsurf-browser.org/">NetSurf</a></span></li>
+<li><a href="images/riscos-wikipedia.png"><img alt="" src="images/riscosthumb-wikipedia.png"></a> <span><a href="http://en.wikipedia.org/wiki/Main_Page">Wikipedia</a></span></li>
+</ul>
+
+<h2 id="gtk">GTK (e.g. Linux, BSDs, etc...)</h2>
+
+<ul class="screenshotgallery">
+<li><a href="images/gtk-bbc.png"><img alt="" src="images/gtkthumb-bbc.png"></a> <span><a href="http://www.bbc.co.uk/">BBC</a></span></li>
+<li><a href="images/gtk-netsurf.png"><img alt="" src="images/gtkthumb-netsurf.png"></a> <span><a href="http://www.netsurf-browser.org/">NetSurf</a></span></li>
+<li><a href="images/gtk-wikipedia.png"><img alt="" src="images/gtkthumb-wikipedia.png"></a> <span><a href="http://en.wikipedia.org/wiki/Main_Page">Wikipedia</a></span></li>
+</ul>
+
+<h2 id="macosx">Mac OS X</h2>
+
+<ul class="screenshotgallery">
+<li><a href="images/cocoa-bbc.png"><img alt="" src="images/cocoathumb-bbc.png"></a> <span><a href="http://www.bbc.co.uk/">BBC</a></span></li>
+<li><a href="images/cocoa-netsurf.png"><img alt="" src="images/cocoathumb-netsurf.png"></a> <span><a href="http://www.netsurf-browser.org/">NetSurf</a></span></li>
+<li><a href="images/cocoa-wikipedia.png"><img alt="" src="images/cocoathumb-wikipedia.png"></a> <span><a href="http://en.wikipedia.org/wiki/Main_Page">Wikipedia</a></span></li>
+</ul>
+
+<h2 id="amigaos">AmigaOS 4</h2>
+
+<ul class="screenshotgallery">
+<li><a href="images/amiga-bbc.jpg"><img alt="" src="images/amigathumb-bbc.png"></a> <span><a href="http://www.bbc.co.uk/">BBC</a></span></li>
+<li><a href="images/amiga-netsurf.jpg"><img alt="" src="images/amigathumb-netsurf.png"></a> <span><a href="http://www.netsurf-browser.org/">NetSurf</a></span></li>
+<li><a href="images/amiga-wikipedia.png"><img alt="" src="images/amigathumb-wikipedia.png"></a> <span><a href="http://en.wikipedia.org/wiki/Main_Page">Wikipedia</a></span></li>
+</ul>
+
+<h2 id="framebuffer">Framebuffer</h2>
+
+<p>The framebuffer front end lets NetSurf run on any system that can provide a framebuffer surface and user input. It has no operating system or GUI toolkit requirements.</p>
+
+<ul class="screenshotgallery">
+<li><a href="images/framebuffer-bbc.png"><img alt="" src="images/framebufferthumb-bbc.png"></a> <span><a href="http://www.bbc.co.uk/">BBC</a></span></li>
+<li><a href="images/framebuffer-netsurf.png"><img alt="" src="images/framebufferthumb-netsurf.png"></a> <span><a href="http://www.netsurf-browser.org/">NetSurf</a></span></li>
+<li><a href="images/framebuffer-wikipedia.png"><img alt="" src="images/framebufferthumb-wikipedia.png"></a> <span><a href="http://en.wikipedia.org/wiki/Main_Page">Wikipedia</a></span></li>
+</ul>
+
+<h2 id="haiku">Haiku &amp; BeOS</h2>
+
+<ul class="screenshotgallery">
+<li><a href="images/beos-bbc.png"><img alt="" src="images/beosthumb-bbc.png"></a> <span><a href="http://www.bbc.co.uk/">BBC</a></span></li>
+<li><a href="images/beos-netsurf.png"><img alt="" src="images/beosthumb-netsurf.png"></a> <span><a href="http://www.netsurf-browser.org/">NetSurf</a></span></li>
+<li><a href="images/beos-wikipedia.png"><img alt="" src="images/beosthumb-wikipedia.png"></a> <span><a href="http://en.wikipedia.org/wiki/Main_Page">Wikipedia</a></span></li>
+</ul>
+
+<h2 id="atari">Atari</h2>
+
+<ul class="screenshotgallery">
+<li><a href="images/atari-bbc.png"><img alt="" src="images/atarithumb-bbc.png"></a> <span><a href="http://www.bbc.co.uk/">BBC</a></span></li>
+<li><a href="images/atari-netsurf.png"><img alt="" src="images/atarithumb-netsurf.png"></a> <span><a href="http://www.netsurf-browser.org/">NetSurf</a></span></li>
+<li><a href="images/atari-wikipedia.png"><img alt="" src="images/atarithumb-wikipedia.png"></a> <span><a href="http://en.wikipedia.org/wiki/Main_Page">Wikipedia</a></span></li>
+</ul>
+
+<h2 id="windows">Windows</h2>
+
+<p>Currently very basic, the Windows port is really just a demonstration at the moment.</p>
+
+<ul class="screenshotgallery">
+<li><a href="images/windows-bbc.png"><img alt="" src="images/windowsthumb-bbc.png"></a> <span><a href="http://www.bbc.co.uk/">BBC</a></span></li>
+<li><a href="images/windows-netsurf.png"><img alt="" src="images/windowsthumb-netsurf.png"></a> <span><a href="http://www.netsurf-browser.org/">NetSurf</a></span></li>
+<li><a href="images/windows-wikipedia.png"><img alt="" src="images/windowsthumb-wikipedia.png"></a> <span><a href="http://en.wikipedia.org/wiki/Main_Page">Wikipedia</a></span></li>
+</ul>
+
+<div class="footer">
+<p>Copyright 2003 - 2011 The NetSurf Developers</p>
+</div>
+
+</div>
+
+
+<form method="get" action="http://www.google.co.uk/search">
+<div class="searchbox">
+<input type="hidden" name="q" value="site:netsurf-browser.org">
+<input type="text" name="q" maxlength="255"><br>
+<input type="submit" value="Search" name="btnG">
+</div>
+</form>
+
+</body>
+</html>

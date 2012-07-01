@@ -1,0 +1,148 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN"
+        "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+<title>NetSurf | Thanks from the NetSurf Team!</title>
+<link rel="stylesheet" type="text/css" href="/netsurf.css">
+<link rel="icon" type="image/png" href="/webimages/favicon.png">
+</head>
+
+<body>
+<p class="banner"><a href="/"><img src="/netsurf.png" alt="NetSurf"></a></p>
+
+<div class="navigation">
+<div class="navsection">
+<ul>
+<li><a href="/about/">About NetSurf</a>
+<ul>
+<li><a href="/about/news">News</a></li>
+<li><a href="/about/screenshots/">Screenshots</a></li>
+<li><a href="/about/team">Team</a></li>
+<li><a href="/about/awards">Awards</a></li>
+<li><a href="/about/licence">Licence</a></li>
+<li><a href="/about/thanks">Thanks</a></li>
+</ul>
+</li>
+<li><a href="/downloads/">Downloads</a></li>
+<li><a href="/documentation/">Documentation</a></li>
+<li><a href="/developers/">Development area</a></li>
+<li><a href="/webmasters/">Webmaster area</a></li>
+<li><a href="/contact/">Contact</a></li>
+</ul>
+</div>
+
+<div class="navsection">
+<ul class="languages">
+<!--<li><a href="index.de">Deutsch</a></li>-->
+<li>English</li>
+<!--<li><a href="index.fr">Français</a></li>-->
+<!--<li><a href="index.nl">Nederlands</a></li>-->
+</ul>
+</div>
+
+<div class="navsection">
+<ul class="sitelinks">
+<li><a href="http://wiki.netsurf-browser.org/">Development wiki</a></li>
+<li><a href="http://source.netsurf-browser.org/">SVN repository viewer</a></li>
+</ul>
+</div>
+
+</div>
+
+<div class="content">
+
+<p class="breadcrumbs"><a href="/">Home</a> » <a href="/about/">About NetSurf</a> » Thanks</p>
+
+<h1>Thanks from the NetSurf Team!</h1>
+
+<p>We would like to thank the following organisations for their kind generosity and the help they have given us:</p>
+
+<ul>
+<li><a href="#AdvSix">Advantage Six</a></li>
+<li><a href="#Foundry">The Foundry</a></li>
+<li><a href="#GSoC">Google Summer of Code</a></li>
+<li><a href="#Pepperfish">Pepperfish</a></li>
+<li><a href="#Simtec">Simtec Electronics</a></li>
+</ul>
+
+<p class="updated">Last updated 28 September 2011</p>
+
+<h2 id="AdvSix"><img class="thankslogo" src="/webimages/logoadv6.png" alt="">Advantage Six</h2>
+
+<p>Advantage Six Ltd offer design, manufacture and support services for OEM customers. One of their products is the A9home computer which runs the RISC OS operating system.</p>
+
+<p>Advantage Six have donated two A9homes to the NetSurf developers. At RISC OS computer shows, Advantage Six have often shared their internet connection with the NetSurf stand. This allows us to show people NetSurf in action, and also for users to show us how they use NetSurf.</p>
+
+<ul>
+<li><a href="http://www.advantagesix.co.uk/">Advantage Six</a></li>
+<li><a href="http://www.advantagesix.co.uk/products/A9home.html">A9home computer</a></li>
+</ul>
+
+<h2 id="Foundry"><img class="thankslogo" src="/webimages/logofoundry.png" alt="">The Foundry</h2>
+
+<p>The Foundry is a world-leading innovator of visual effects and image processing technologies that boost productivity in motion picture and video post-production. Users of their software include Hollywood movie makers such as Warner Bros, The Moving Picture Company, Weta Digital, Sony Pictures, and more.</p>
+
+<p>The Foundry donated a 1.66 GHz intel core duo powered Mac Mini running Mac OS X 10.6.8 to the NetSurf project. It has been set up to allow developers to log in and use remotely, enabling us to build and test the browser on Mac OS X.</p>
+
+<ul>
+<li><a href="http://www.thefoundry.co.uk/">The Foundry</a></li>
+</ul>
+
+<h2 id="GSoC"><img class="thankslogo" src="/webimages/logogsoc2008.png" alt="">Google Summer of Code</h2>
+
+<p>Google Summer of Code generously offers funding for students to work on open source projects over the summer. NetSurf was selected to participate as a mentoring organisation in both the 2008 and 2009 programmes. Several excellent students worked with us and the experience proved a great success for NetSurf.</p>
+
+<h3>GSoC 2008</h3>
+
+<p>Our students completed our new HTML5 parser, vastly overhauled the GTK front end, implemented PDF export, added print functionality to the GTK version and split bits of NetSurf out into separate libraries, for ease of maintenance and use by other projects. In addition to all this, taking part in Google Summer of Code also raised NetSurf's profile in the wider open source community.</p>
+
+<ul>
+<li><a href="http://code.google.com/soc/2008/">Google Summer of Code 2008</a></li>
+<li><a href="http://code.google.com/soc/2008/netsurf/about.html">GSoC 2008 - NetSurf organisation listing</a></li>
+</ul>
+
+<h3>GSoC 2009</h3>
+
+<p>In the second year our students worked on several areas of the project. Much work was done on our new Document Object Model library. A set of core widgets like scrollbars and text inputs was created. Much previously RISC OS specific functionality was moved from the RISC OS front end to the multi-platform core. These include treeviews, global history, cookie management, and page text search. The GTK front end was much improved with interfaces for the new core functionality and other features like a search bar and favicons.</p>
+
+<ul>
+<li><a href="http://socghop.appspot.com/">Google Summer of Code</a></li>
+<li><a href="http://socghop.appspot.com/gsoc/org/home/google/gsoc2009/netsurf">GSoC 2009 - NetSurf organisation listing</a></li>
+</ul>
+
+<h2 id="Pepperfish"><img class="thankslogo" src="/webimages/logoppf.png" alt="">Pepperfish</h2>
+
+<p>Pepperfish is a small independent hosting provider. They generously host the NetSurf web site, mailing lists and downloads. They also take care of all our web server setup and configuration needs.</p>
+
+<ul>
+<li><a href="http://www.pepperfish.net/">Pepperfish</a></li>
+</ul>
+
+<h2 id="Simtec"><img class="thankslogo" src="/webimages/logosimtec.png" alt="">Simtec Electronics</h2>
+
+<p>Simtec Electronics is an experienced electronics development and design consultancy. In addition to their range of design and manufacture services, they provide an extensive range of standard hardware and software products that include ARM processor evaluation boards, I/O modules, the ABLE boot loader firmware and an embedded USB host stack.</p>
+
+<p>Simtec sponsored the framebuffer port of NetSurf. This front end requires no GUI toolkit. It runs on the Linux framebuffer and on Simtec's ABLE boot loader. This enables NetSurf to be used on small devices without the overheads of a desktop windowing system.</p>
+
+<ul>
+<li><a href="http://www.simtec.co.uk/">Simtec Electronics</a></li>
+<li><a href="http://www.simtec.co.uk/products/SWABLE/">ABLE boot loader</a></li>
+</ul>
+
+<div class="footer">
+<p>Copyright 2003 - 2011 The NetSurf Developers</p>
+</div>
+
+</div>
+
+
+<form method="get" action="http://www.google.co.uk/search">
+<div class="searchbox">
+<input type="hidden" name="q" value="site:netsurf-browser.org">
+<input type="text" name="q" maxlength="255"><br>
+<input type="submit" value="Search" name="btnG">
+</div>
+</form>
+
+</body>
+</html>
