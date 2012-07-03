@@ -83,11 +83,9 @@
 
 <p>The documentation is part of the web site and it is copied into the NetSurf application by the autobuilder. The autobuilder automatically makes a few changes to links in the documentation, to ensure they work off line. It is important that it is the web site version of the documentation is translated.</p>
 
-<p>The simplest way to get the latest files is to use Subversion, as follows:</p>
+<p>The simplest way to get the latest files is to use Git, as follows:</p>
 
-<p><code>*<strong>svn checkout svn://svn.netsurf-browser.org/trunk/netsurf/!NetSurf</strong></code><br><code>*<strong>svn checkout svn://svn.netsurf-browser.org/trunk/netsurfweb</strong></code></p>
-
-<p>The <a href="http://www.cp15.org/versioncontrol/">Subversion client</a> must first have been seen by the filer.</p>
+<p><code>$ <strong>git clone git://git.netsurf-browser.org/netsurf.git</strong></code><br><code>$ <strong>git clone git://git.netsurf-browser.org/netsurf-website.git</strong></code></p>
 
 <p>The important files are</p>
 
@@ -114,7 +112,7 @@
 
 <h2 id="FileSubmission">File submission</h2>
 
-<p>Please send any translated files to Michael &lt;<a href="mailto:tlsa@netsurf-browser.org">tlsa@netsurf-browser.org</a>&gt;.</p>
+<p>Please send any translated files to the <a href="/contact/">development mailing list</a>.</p>
 
 
 <div class="footer">

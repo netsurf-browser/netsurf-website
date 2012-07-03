@@ -175,7 +175,7 @@
 <ul class="docsections">
 <li><strong><a href="develop">Developer Information</a></strong>
 <ul>
-<li><a href="develop#Subversion">Source control</a></li>
+<li><a href="develop#SourceControl">Source control</a></li>
 <li><a href="develop#Compiling">Compiling</a></li>
 <li><a href="develop#SourceDocumentation">Source documentation</a></li>
 <li><a href="develop#Communication">Communication</a></li>
