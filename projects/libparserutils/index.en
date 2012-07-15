@@ -66,9 +66,9 @@
 
 <h2>Source code</h2>
 
-<p>You can <a href="http://source.netsurf-browser.org/trunk/libparserutils/">browse the source code</a> via the online interface. Alternatively, you can check it out of SVN:</p>
+<p>You can <a href="http://source.netsurf-browser.org/?p=libparserutils.git;a=summary">browse the source code</a> via the online interface. Alternatively, you can check it out with Git:</p>
 
-<p class="svncommand">$ svn co svn://svn.netsurf-browser.org/trunk/libparserutils</p>
+<p class="svncommand">$ git clone git://git.netsurf-browser.org/libparserutils.git</p>
 
 <p>LibParserUtils is licensed under the <a href="http://opensource.org/licenses/mit-license.php">MIT Licence</a>.</p>
 
