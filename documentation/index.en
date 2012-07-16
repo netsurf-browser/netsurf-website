@@ -181,12 +181,6 @@
 <li><a href="develop#Communication">Communication</a></li>
 <li><a href="develop#Translations">Translations</a></li>
 </ul></li>
-
-<li><strong><a href="robuild">Building NetSurf on RISC OS</a></strong>
-<ul>
-<li><a href="robuild#Requirements">Requirements</a></li>
-<li><a href="robuild#GettingStarted">Getting started</a></li>
-</ul></li>
 </ul>
 
 

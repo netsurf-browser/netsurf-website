@@ -88,7 +88,7 @@
 <p>Users of Unix-like platforms, including Linux, should follow the build instructions provided in the <a href="http://source.netsurf-browser.org/?p=netsurf.git;a=blob_plain;f=Docs/BUILDING-GTK;hb=HEAD"><code>Docs/BUILDING-GTK</code></a> file. This can be found in the source tree or viewed via the Git web interface.</p>
 
 <h3>RISC OS</h3>
-<p>RISC OS users should consult the <a href="/documentation/robuild">build instructions</a> in the <a href="/documentation">documentation</a>.</p>
+<p>RISC OS users should follow the build instructions provided in the <a href="http://source.netsurf-browser.org/?p=netsurf.git;a=blob_plain;f=Docs/BUILDING-RISC_OS;hb=HEAD"><code>Docs/BUILDING-RISC_OS</code></a> file. This can be found in the source tree or viewed via the Git web interface.</p>
 
 <h3>Haiku and BeOS</h3>
 <p>Users of BeOS-like platforms should follow the build instructions provided in the <a href="http://source.netsurf-browser.org/?p=netsurf.git;a=blob_plain;f=Docs/BUILDING-BeOS;hb=HEAD"><code>Docs/BUILDING-BeOS</code></a> file. This can be found in the source tree or viewed via the Git web interface.</p>
