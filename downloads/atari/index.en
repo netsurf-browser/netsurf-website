@@ -54,8 +54,8 @@
 
 <div class="bignote">
 <dl>
-<dt><a href="http://freeshell.de/~monokrom/geeklog/index.php?topic=20110219230358215">Test build</a> (off site)</dt>
-<dd>Development builds may be available for those that want to try the latest experimental features.</dd>
+<dt><a href="http://ci.netsurf-browser.org/builds/">Test builds</a></dt>
+<dd>Bleeding-edge test builds are available for those that want to try the latest experimental features.</dd>
 </dl>
 </div>
 

@@ -52,12 +52,12 @@
 
 <h1>Mac OS X NetSurf Downloads</h1>
 
-<!--div class="bignote">
+<div class="bignote">
 <dl>
-<dt><a href="">Test build</a></dt>
-<dd>A development build is available for those that want to try the latest experimental features.</dd>
+<dt><a href="http://ci.netsurf-browser.org/builds/">Test builds</a></dt>
+<dd>Bleeding-edge test builds are available for those that want to try the latest experimental features.</dd>
 </dl>
-</div-->
+</div>
 
 <div class="downloadlatestouter">
 <div class="downloadlatest">

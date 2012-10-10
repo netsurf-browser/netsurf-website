@@ -54,8 +54,8 @@
 
 <div class="bignote">
 <dl>
-<dt><a href="http://www.aminet.net/comm/www/netsurf.lha">Test build</a> (Aminet)</dt>
-<dd>A development build is available for those that want to try the latest experimental features.</dd>
+<dt><a href="http://ci.netsurf-browser.org/builds/">Test builds</a></dt>
+<dd>Bleeding-edge test builds are available for those that want to try the latest experimental features.</dd>
 </dl>
 </div>
 
