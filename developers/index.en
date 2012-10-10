@@ -116,11 +116,6 @@
 
 <p>It is also possible to browse the source online via the <a href="http://source.netsurf-browser.org/?p=netsurf.git">web interface</a>.</p>
 
-<h2>Recent changes</h2>
-
-<p>All times are in UTC.</p>
-<!--#include virtual="/downloads/development/shortlog.txt"-->
-
 <h2>Contact the other developers</h2>
 
 <p>If you want to contribute to NetSurf, the best thing to do is to get in touch with the developers. NetSurf's core development team communicate a great deal via <a href="/contact/#IRCChannel">IRC</a> and also via the <a href="/contact/#MailingLists">developer's mailing list</a>.</p>
