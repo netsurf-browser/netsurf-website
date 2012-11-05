@@ -33,7 +33,7 @@
 
 <h2>What is LibCSS?</h2>
 
-<p>LibCSS is a CSS (Cascading Style Sheet) parser and selection engine, written in C. It was developed as part of the <a href="/">NetSurf</a> project and is available for use by other software under the MIT licence. For further details, see the <a href="http://source.netsurf-browser.org/?p=libcss.git;a=blob_plain;f=README;hb=HEAD">readme</a>.</p>
+<p>LibCSS is a CSS (Cascading Style Sheet) parser and selection engine, written in C. It was developed as part of the <a href="/">NetSurf</a> project and is available for use by other software under the MIT licence. For further details, see the <a href="http://source.netsurf-browser.org/libcss.git/plain/README">readme</a>.</p>
 
 <h2>Features</h2>
 
@@ -54,7 +54,7 @@
 
 <h2>Source code</h2>
 
-<p>You can <a href="http://source.netsurf-browser.org/?p=libcss.git;a=summary">browse the source code</a> via the online interface. Alternatively, you can check it out with Git:</p>
+<p>You can <a href="http://source.netsurf-browser.org/libcss.git/">browse the source code</a> via the online interface. Alternatively, you can check it out with Git:</p>
 
 <p class="svncommand">$ git clone git://git.netsurf-browser.org/libcss.git</p>
 

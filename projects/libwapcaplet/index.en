@@ -33,11 +33,11 @@
 
 <h2>What is LibWapcaplet?</h2>
 
-<p>LibWapcaplet is a string internment library, written in C. It provides reference counted string interment and rapid string comparison functionality. It was developed as part of the <a href="/">NetSurf</a> project and is available for use by other software under the MIT licence. For further details, see the <a href="http://source.netsurf-browser.org/?p=libwapcaplet.git;a=blob_plain;f=README;hb=HEAD">readme</a>.</p>
+<p>LibWapcaplet is a string internment library, written in C. It provides reference counted string interment and rapid string comparison functionality. It was developed as part of the <a href="/">NetSurf</a> project and is available for use by other software under the MIT licence. For further details, see the <a href="http://source.netsurf-browser.org/libwapcaplet.git/plain/README">readme</a>.</p>
 
 <h2>Source code</h2>
 
-<p>You can <a href="http://source.netsurf-browser.org/?p=libwapcaplet.git;a=summary">browse the source code</a> via the online interface. Alternatively, you can check it out with Git:</p>
+<p>You can <a href="http://source.netsurf-browser.org/libwapcaplet.git/">browse the source code</a> via the online interface. Alternatively, you can check it out with Git:</p>
 
 <p class="svncommand">$ git clone git://git.netsurf-browser.org/libwapcaplet.git</p>
 

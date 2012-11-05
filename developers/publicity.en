@@ -58,15 +58,15 @@
 <dt>Full NetSurf logo</dt>
 <dd>
 <ul>
-<li><a href="http://source.netsurf-browser.org/?p=art.git;a=blob_plain;f=logo/full/NetSurf%2Cd94;hb=HEAD">Original ArtWorks format</a></li>
-<li><a href="http://source.netsurf-browser.org/?p=art.git;a=blob_plain;f=logo/full/NetSurf.svg;hb=HEAD">SVG format</a></li>
+<li><a href="http://source.netsurf-browser.org/art.git/plain/logo/full/NetSurf,d94">Original ArtWorks format</a></li>
+<li><a href="http://source.netsurf-browser.org/art.git/plain/logo/full/NetSurf.svg">SVG format</a></li>
 </ul>
 </dd>
 <dt>NetSurf emblem (no text)</dt>
 <dd>
 <ul>
-<li><a href="http://source.netsurf-browser.org/?p=art.git;a=blob_plain;f=logo/emblem/NetSurf%2Cd94;hb=HEAD">Original ArtWorks format</a></li>
-<li><a href="http://source.netsurf-browser.org/?p=art.git;a=blob_plain;f=logo/emblem/NetSurf.svg;hb=HEAD">SVG format</a></li>
+<li><a href="http://source.netsurf-browser.org/art.git/plain/logo/emblem/NetSurf,d94">Original ArtWorks format</a></li>
+<li><a href="http://source.netsurf-browser.org/art.git/plain/logo/emblem/NetSurf.svg">SVG format</a></li>
 </ul>
 </dd>
 </dl>

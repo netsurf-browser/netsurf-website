@@ -73,23 +73,23 @@
 
 <p><code>$ git clone git://git.netsurf-browser.org/netsurf.git</code></p>
 
-<p>The latest source code can also be viewed via a <a href="http://source.netsurf-browser.org/?p=netsurf.git">web interface</a>.</p>
+<p>The latest source code can also be viewed via a <a href="http://source.netsurf-browser.org/netsurf.git/">web interface</a>.</p>
 
 <h2 id="BuildInstructions">Build Instructions</h2>
 
 <p>There are two versions of NetSurf: NetSurf for RISC OS and GTK NetSurf (often referred to as nsgtk).</p>
 
 <h3>Unix-like platforms</h3>
-<p>Users of Unix-like platforms, including Linux, should follow the build instructions provided in the <a href="http://source.netsurf-browser.org/?p=netsurf.git;a=blob_plain;f=Docs/BUILDING-GTK;hb=HEAD"><code>Docs/BUILDING-GTK</code></a> file. This can be found in the source tree or viewed via the Git web interface.</p>
+<p>Users of Unix-like platforms, including Linux, should follow the build instructions provided in the <a href="http://source.netsurf-browser.org/netsurf.git/plain/Docs/BUILDING-GTK"><code>Docs/BUILDING-GTK</code></a> file. This can be found in the source tree or viewed via the Git web interface.</p>
 
 <h3>RISC OS</h3>
-<p>RISC OS users should follow the build instructions provided in the <a href="http://source.netsurf-browser.org/?p=netsurf.git;a=blob_plain;f=Docs/BUILDING-RISC_OS;hb=HEAD"><code>Docs/BUILDING-RISC_OS</code></a> file. This can be found in the source tree or viewed via the Git web interface.</p>
+<p>RISC OS users should follow the build instructions provided in the <a href="http://source.netsurf-browser.org/netsurf.git/plain/Docs/BUILDING-RISC_OS"><code>Docs/BUILDING-RISC_OS</code></a> file. This can be found in the source tree or viewed via the Git web interface.</p>
 
 <h3>Haiku and BeOS</h3>
-<p>Users of BeOS-like platforms should follow the build instructions provided in the <a href="http://source.netsurf-browser.org/?p=netsurf.git;a=blob_plain;f=Docs/BUILDING-BeOS;hb=HEAD"><code>Docs/BUILDING-BeOS</code></a> file. This can be found in the source tree or viewed via the Git web interface.</p>
+<p>Users of BeOS-like platforms should follow the build instructions provided in the <a href="http://source.netsurf-browser.org/netsurf.git/plain/Docs/BUILDING-BeOS"><code>Docs/BUILDING-BeOS</code></a> file. This can be found in the source tree or viewed via the Git web interface.</p>
 
 <h3>AmigaOS</h3>
-<p>Users of AmigaOS should follow the build instructions provided in the <a href="http://source.netsurf-browser.org/?p=netsurf.git;a=blob_plain;f=Docs/BUILDING-AmigaOS;hb=HEAD"><code>Docs/BUILDING-AmigaOS</code></a> file. This can be found in the source tree or viewed via the Git web interface.</p>
+<p>Users of AmigaOS should follow the build instructions provided in the <a href="http://source.netsurf-browser.org/netsurf.git/plain/Docs/BUILDING-AmigaOS"><code>Docs/BUILDING-AmigaOS</code></a> file. This can be found in the source tree or viewed via the Git web interface.</p>
 
 
 <div class="footer">
