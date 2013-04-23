@@ -65,6 +65,8 @@
 <p>Most recent first:</p>
 
 <dl class="releases">
+<dt>LibCSS 0.2.0</dt>
+<dd><a href="http://download.netsurf-browser.org/libs/releases/libcss-0.2.0-src.tar.gz">Tarball</a> &ndash; <a href="#changes-0.2.0">Changes</a></dd>
 <dt>LibCSS 0.1.2</dt>
 <dd><a href="http://download.netsurf-browser.org/libs/releases/libcss-0.1.2-src.tar.gz">Tarball</a> &ndash; <a href="#changes-0.1.2">Changes</a></dd>
 <dt>LibCSS 0.1.1</dt>
@@ -80,6 +82,14 @@
 <h2>Changes</h2>
 
 <dl class="changes">
+<dt id="changes-0.2.0">LibCSS 0.2.0</dt>
+<dd><ul>
+<li>Updated example code.</li>
+<li>Added support for CSS widows and orphans properties.</li>
+<li>Minor selection optimisations.</li>
+<li>Several minor fixes.</li>
+<li>Updated to use new core buildsystem.</li>
+</ul></dd>
 <dt id="changes-0.1.2">LibCSS 0.1.2</dt>
 <dd><ul>
 <li>Avoided interning standard strings for every stylesheet, style tag and style attribute.</li>
