@@ -114,7 +114,8 @@ dl.instructions dd > p + p {
 	padding: 0; }
 
 dl.releases {
-	overflow: hidden; }
+	overflow: hidden;
+	margin-left: 1.8em; }
 
 dl.releases > dt {
 	float: left;
@@ -124,7 +125,7 @@ dl.releases > dd {
 	float: left; }
 
 dl.changes {
-	margin-right: 1.8em; }
+	margin-left: 1.8em; }
 
 dl.changes > dd > ul {
 	margin: 0.2em 0 0.6em 0; }
