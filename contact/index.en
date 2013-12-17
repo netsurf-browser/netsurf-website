@@ -57,7 +57,7 @@
 <h2 id="UserSupportTracker">User support tracker</h2>
 
 <dl>
-<dt>[<a href="http://bugs.netsurf-browser.org/">NetSurf Bug Report System</a></dt>
+<dt><a href="http://bugs.netsurf-browser.org/">NetSurf Bug Report System</a></dt>
 <dd>If you run into problems using NetSurf, please read the guidelines for reporting bugs and submit them to our bug tracker.</dd>
 </dl>
 
@@ -115,7 +115,7 @@
 
 
 <div class="footer">
-<p>Copyright 2003 - 2009 The NetSurf Developers</p>
+<p>Copyright 2003 - 2013 The NetSurf Developers</p>
 </div>
 
 </div>
