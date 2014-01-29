@@ -58,6 +58,8 @@
 <h1>News</h1>
 
 <dl class="news">
+<dt><a href="http://vincentsanders.blogspot.co.uk/2014/01/netsurf-developer-workshop-redux.html">NetSurf developer workshop report</a> <span>06 Jan 2014</span></dt>
+<dd>The NetSurf core developers gathered in Cambridge at the start of the year, and managed to do a considerable amount of work across various areas of the project.  See the <a href="http://vincentsanders.blogspot.co.uk/2014/01/netsurf-developer-workshop-redux.html">developer workshop report</a> for more details.  Thanks to <a href="http://www.collabora.com/">Collabora</a> for hosting the event.</dd>
 <dt><a href="http://bugs.netsurf-browser.org/">New bug report system launched</a> <span>17 Dec 2013</span></dt>
 <dd>We have created a new bug reporting system and transferred most of the existing reports from the old SourceForge powered bug tracker.  Let us know if you have any trouble with the new system.  The NetSurf project no longer uses SourceForge, and any issues raised there will go unseen.</dd>
 <dt><a href="http://vlists.pepperfish.net/pipermail/netsurf-dev-netsurf-browser.org/2013-December/003230.html">LibCSS selection performance boost</a> <span>02 Dec 2013</span></dt>
