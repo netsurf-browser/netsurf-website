@@ -57,13 +57,6 @@
 
 <h1>The NetSurf Developers</h1>
 
-<h2>James Bursa</h2>
-
-<ul>
-<li>First check in: 22 April 2002</li>
-<li>IRC name: zamez</li>
-</ul>
-
 <h2>John-Mark Bell</h2>
 
 <p>John-Mark spends most of his time avoiding the layout engine, as he thinks that overexposure to it will result in the early onset of dementia. Over the years, he has contributed to a number of areas of NetSurf &ndash; particularly anything that doesn't involve touching any user interface code. He is also responsible for creating many of the project's core libraries.</p>
@@ -75,26 +68,13 @@
 
 <h2>Michael Drake</h2>
 
-<p>Michael is involved most in developing the layout and rendering engine. He also contributes to other areas of the core code and usually seeks to evade front end work. When he is induced to work on platform specific code, it is typically to address interaction with the core, or to implement, fix, or improve performance of the front end's rendering code.</p>
+<p>Michael is involved most in developing the layout and rendering engine. He wrote the treeview implementation and the current bookmarks, history and cookie managers. He also contributes to other areas of the NetSurf core and project libraries. When he is induced to work on platform specific code, it is typically to address interaction with the core, or to implement, fix, or improve performance of front end rendering code.</p>
 
 <p>He is responsible for most of the project's web site, and has worked on the project graphics and documentation.</p>
 
 <ul>
 <li>First check in: 26 September 2003</li>
 <li>IRC name: tlsa</li>
-</ul>
-
-<h2>Richard Wilson</h2>
-
-<p>When he finds time away from his day job as an international man of mystery, Richard enjoys flailing his arms towards a keyboard and trying to make NetSurf as beautiful as the contours of a Cuban virgin's thighs.</p>
-
-<p>He is responsible for implementing various sections of NetSurf &ndash; the ones he'll admit to include GIF, BMP and ICO support, the current frames implementation, minor sections of the CSS and layout code, the hotlist and global history, toolbars and themes, URL auto-completion, buffered rendering, interactive help, the RISC&nbsp;OS GUI and image rendering code, RISC&nbsp;OS image virtual memory / compression, and probably 90% of the bugs.</p>
-
-<p>Unfortunately Richard has had precious little time for development work recently, but an aged RiscPC is his partner when he does.</p>
-
-<ul>
-<li>First check in: 9 March 2004</li>
-<li>IRC name: rjwii</li>
 </ul>
 
 <h2>John Tytgat</h2>
@@ -106,13 +86,6 @@
 <ul>
 <li>First check in: 1 May 2004</li>
 <li>IRC name: joty</li>
-</ul>
-
-<h2>Adrian Lees</h2>
-
-<ul>
-<li>First check in: 25 March 2005</li>
-<li>IRC name: adrianl</li>
 </ul>
 
 <h2>Daniel Silverstone</h2>
@@ -177,9 +150,40 @@
 <li>IRC name: sff, stevef</li>
 </ul>
 
-<h2>Sven Weidauer</h2>
+<h2>Previous team members</h2>
 
-<p>Sven wrote and maintains the Mac OS X front end. He tries to avoid touching the core but knows that he eventually will have to. His main development machine is an iMac running OS X Snow Leopard and he does some testing on an old PPC iBook running Leopard.</p>
+<h3>James Bursa</h3>
+
+<p>James was the original developer of NetSurf.</p>
+
+<ul>
+<li>First check in: 22 April 2002</li>
+<li>IRC name: zamez</li>
+</ul>
+
+<h3>Richard Wilson</h3>
+
+<p>When he found time away from his day job as an international man of mystery, Richard enjoyed flailing his arms towards a keyboard and trying to make NetSurf as beautiful as the contours of a Cuban virgin's thighs.</p>
+
+<p>He was responsible for implementing various sections of NetSurf &ndash; the ones he'll admit to include GIF, BMP and ICO support, the RISC OS frames implementation, minor sections of the CSS and layout code, the old hotlist and global history, the toolbars and themes, URL auto-completion, buffered rendering, interactive help, the RISC&nbsp;OS GUI and image rendering code, RISC&nbsp;OS image virtual memory / compression, and probably 90% of the bugs.</p>
+
+<p>Unfortunately Richard has had precious little time for development work recently, but an aged RiscPC is his partner when he does.</p>
+
+<ul>
+<li>First check in: 9 March 2004</li>
+<li>IRC name: rjwii</li>
+</ul>
+
+<h3>Adrian Lees</h3>
+
+<ul>
+<li>First check in: 25 March 2005</li>
+<li>IRC name: adrianl</li>
+</ul>
+
+<h3>Sven Weidauer</h3>
+
+<p>Sven wrote the Mac OS X front end. His main development machine was an iMac running OS X Snow Leopard and he did some testing on an old PPC iBook running Leopard.</p>
 
 <ul>
 <li>First check in: 12 January 2011</li>
