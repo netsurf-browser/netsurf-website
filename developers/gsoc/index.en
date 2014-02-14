@@ -52,6 +52,10 @@
 
 <h1>Google Summer of Code</h1>
 
+<p>Our previous involvement with Google Summenr of Code is summarised here.</p>
+
+<h2>Google Summer of Code 2009</h2>
+
 <p>The NetSurf project was selected to participate in <a href="http://code.google.com/soc/"> Google Summer of Code 2009</a> as a mentoring organisation. This year we are mentoring three students.</p>
 
 <dl class="gsocstudents">
@@ -81,9 +85,7 @@
 </dd>
 </dl>
 
-<!--p>Our students are blogging their progress this summer. You can follow their activities on <a href="http://planet.netsurf-browser.org/">Planet NetSurf</a>.</p-->
-
-<p>Our <a href="2009ideas">project ideas</a> page for Google Summer of Code is still available.</p>
+<p>Our <a href="2009ideas">project ideas</a> page for Google Summer of Code 2009 is still available.</p>
 
 <p>We ask students to keep NetSurf's <a href="http://www.netsurf-browser.org/about/#ProjectGoals">project goals</a> in mind, especially the first point. We also ask them to communicate with the developers as much as possible. More information for students is available on the <a href="http://wiki.netsurf-browser.org/">development wiki</a>.</p>
 
