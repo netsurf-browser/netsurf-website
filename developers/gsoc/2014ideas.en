@@ -102,7 +102,7 @@
 <ul>
 <li>
 <p>This should be fairly easy, although perhaps time consuming.</p>
-<p>Implement remaining LibDOM html element specialisations.  The some element specialisations, like html_button_element.c have implementations, while most like html_anchor_element.c do not.</p>
+<p>Implement remaining LibDOM html element specialisations.  Some element specialisations, like html_button_element.c have implementations, while most like html_anchor_element.c do not.</p>
 <p><strong>Existing code:</strong> <a href="http://git.netsurf-browser.org/libdom.git/tree/src/html">libdom/src/html</a>.<br><strong>Specification:</strong> <a href="http://www.w3.org/TR/2003/REC-DOM-Level-2-HTML-20030109/idl-definitions.html">Level 2 Document Object Model HTML</a>, <a href="http://dom.spec.whatwg.org/">DOM Standard</a></p>
 </li>
 </ul>
@@ -120,6 +120,18 @@
 </ul>
 <p>The decision on Phase 2 will be made by the student and mentors, depending on the interests of the student, ability shown in Phase 1, and time remaining.  It is not anticipated that there will be time for a student to do both items of Phase 2, however the work is there if a gifted student makes good progress.</p>
 <p><strong>Skills required:</strong> Experience of the C programming language<br><strong>Skills desirable:</strong> HTML, DOM, CSS
+
+<h2>Mentors</h2>
+
+<p>For mentors we have five of NetSurf's <a href="/about/team">core developers</a>:</p>
+
+<ul>
+<li>John-Mark Bell</li>
+<li>Michael Drake</li>
+<li>Rob Kendrick</li>
+<li>Vincent Sanders</li>
+<li>Daniel Silverstone</li>
+</ul>
 
 <div class="footer">
 <p>Copyright 2003 - 2014 The NetSurf Developers</p>
