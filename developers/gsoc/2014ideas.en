@@ -91,13 +91,13 @@
 <p>Please <a href="/contact/">get in touch</a> our project idea appeals to you or if you have your own idea for either <a href="/">NetSurf</a> or one of NetSurf's <a href="/projects/">libraries</a>. Come and chat to the developers in the NetSurf IRC channel or post to the developer mailing list.</p>
 
 <h2>Update Core Web Technology Libraries</h2>
-<p>This is a project to improve and add features to the <a href="http://www.netsurf-browser.org/">NetSurf project</a>'s core web-technology libraries.  These libraries are MIT licenced and are available to, and used by, other projects.  The libraries in question are:
-</p>
+<p>This is a project to improve and add features to the <a href="http://www.netsurf-browser.org/">NetSurf project</a>'s core web-technology libraries.  These libraries are MIT licenced and are available to, and used by, other projects.  The libraries in question are:</p>
 <ul>
 <li><a href="http://www.netsurf-browser.org/projects/libcss/">LibCSS</a> &ndash; CSS Parser and Selection Engine</li>
 <li><a href="http://www.netsurf-browser.org/projects/libdom/">LibDOM</a> &ndash; Document Object Model library</li>
 <li><a href="http://www.netsurf-browser.org/projects/hubbub/">LibHubbub</a> &ndash; HTML5 Parsing library</li>
 </ul>
+<p>Note that this is a single project, and both phases are part of it.</p>
 <h3>Project Outline</h3>
 <h4>Phase 1</h4>
 <dl>
