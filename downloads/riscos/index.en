@@ -63,7 +63,7 @@
 <div class="downloadlatestouter">
 <div class="downloadlatest">
 <div class="downloadlatestbox">
-<p class="downloadmain downloadfirst"><a href="http://download.netsurf-browser.org/netsurf/releases/pre-built/riscos/netsurf-3.0.zip"><span>NetSurf 3.0 for RISC&nbsp;OS</span> <span>(2.8MB)</span> <span class="downloaddate">20 Apr 2013</span></a></p>
+<p class="downloadmain downloadfirst"><a href="http://download.netsurf-browser.org/netsurf/releases/pre-built/riscos/netsurf-3.1.zip"><span>NetSurf 3.1 for RISC&nbsp;OS</span> <span>(2.8MB)</span> <span class="downloaddate">26 Apr 2014</span></a></p>
 <p class="downloadinstructions"><a href="/documentation/roinfo#GettingStartedInstallation">Installation instructions</a></p>
 <p class="preul">Binary download includes:</p>
 <ul>
@@ -81,7 +81,7 @@
 </div>
 
 <div class="downloadlatestbox downloadlast">
-<p class="downloadmain"><a href="http://download.netsurf-browser.org/netsurf/releases/source/netsurf-3.0-src.tar.gz"><span>NetSurf 3.0 source code</span> <span>(2.5MB)</span> <span class="downloaddate">20 Apr 2013</span></a></p>
+<p class="downloadmain"><a href="http://download.netsurf-browser.org/netsurf/releases/source/netsurf-3.1-src.tar.gz"><span>NetSurf 3.1 source code</span> <span>(2.5MB)</span> <span class="downloaddate">26 Apr 2014</span></a></p>
 <p class="downloadinstructions"><a href="/downloads/source/#BuildInstructions">Build instructions</a></p>
 <p class="preul">Build NetSurf for:</p>
 <ul>
@@ -100,6 +100,13 @@
 
 <h2>Previous releases</h2>
 <dl>
+<dt>NetSurf 3.0</dt>
+<dd>
+<ul>
+<li><a href="http://download.netsurf-browser.org/netsurf/releases/pre-built/riscos/netsurf-3.0.zip">NetSurf 3.0 browser for RISC OS</a> (20 Apr 2013)</li>
+<li><a href="http://download.netsurf-browser.org/netsurf/releases/source/netsurf-3.0-src.tar.gz">NetSurf 3.0 source code</a> (20 Apr 2013)</li>
+</ul>
+</dd>
 <dt>NetSurf 2.9</dt>
 <dd>
 <ul>

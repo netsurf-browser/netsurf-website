@@ -107,7 +107,7 @@
 <tr><th>Jun 2007</th><td>Hubbub HTML parser started</td></tr>
 <tr><th>Jul 2007</th><td>LibDOM DOM implementation started</td></tr>
 <tr><th>Aug 2007</th><td>NetSurf 1.1 released</td></tr>
-<tr><th>Jan 2008</th><td>NetSurf web site redesigend and rewritten</td></tr>
+<tr><th>Jan 2008</th><td>NetSurf web site redesigned and rewritten</td></tr>
 <tr><th>Mar 2008</th><td>NetSurf 1.2 released</td></tr>
 <tr><th>May 2008</th><td>LibCSS CSS parser started</td></tr>
 <tr><th>Jun 2008</th><td>BeOS &amp; Haiku port available</td></tr>
@@ -130,6 +130,9 @@
 <tr><th>Sep 2012</th><td>Early JavaScript support started</td></tr>
 <tr><th>Feb 2013</th><td>Textarea widget used for HTML forms</td></tr>
 <tr><th>Apr 2013</th><td>NetSurf 3.0 released</td></tr>
+<tr><th>Sep 2013</th><td>Redesigned treeviews</td></tr>
+<tr><th>Dec 2013</th><td>Big LibCSS selection speedup</td></tr>
+<tr><th>Apr 2014</th><td>NetSurf 3.1 released</td></tr>
 </table>
 
 <div class="frontscreen"><p class="frontscreen"><a href="screenshots/images/riscos-wikipedia.png"><img src="screenshots/images/riscosthumb-wikipedia.png" alt="GTK NetSurf screenshot."></a> <span>A more recent NetSurf showing <em>Wikipedia</em>.</span></p></div>
@@ -197,7 +200,7 @@
 
 
 <div class="footer">
-<p>Copyright 2003 - 2012 The NetSurf Developers</p>
+<p>Copyright 2003 - 2014 The NetSurf Developers</p>
 </div>
 
 </div>

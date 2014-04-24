@@ -58,6 +58,8 @@
 <h1>News</h1>
 
 <dl class="news">
+<dt><a href="/downloads/">NetSurf 3.1 released</a> <span>26 Apr 2014</span></dt>
+<dd>NetSurf 3.1 contains many improvements over the previous release.  The highlights include much faster CSS selection performance, faster start up time, new look and feel to the treeviews (hotlist/bookmarks, global history and cookie manager), improved options handling, undo/redo support in textareas, and general improvement of forms.  Also included are many other additions, optimisations and bug fixes.  We recommend that all users upgrade.</dd>
 <dt><a href="/about/awards">NetSurf wins Award</a> <span>23 Jan 2014</span></dt>
 <dd>NetSurf won the award for &quot;best non-commercial product&quot; at the 2012/2013 RISC OS Awards.  Thanks to everyone that voted for us!</dd>
 <dt><a href="http://vincentsanders.blogspot.co.uk/2014/01/netsurf-developer-workshop-redux.html">NetSurf developer workshop report</a> <span>06 Jan 2014</span></dt>
@@ -172,7 +174,7 @@
 
 
 <div class="footer">
-<p>Copyright 2003 - 2013 The NetSurf Developers</p>
+<p>Copyright 2003 - 2014 The NetSurf Developers</p>
 </div>
 
 </div>
