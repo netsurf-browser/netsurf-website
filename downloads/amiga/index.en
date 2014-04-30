@@ -63,7 +63,7 @@
 <div class="downloadlatestouter">
 <div class="downloadlatest">
 <div class="downloadlatestbox">
-<p class="downloadmain downloadfirst"><a href="http://download.netsurf-browser.org/netsurf/releases/pre-built/amiga/netsurf-2.9.lha"><span>NetSurf 2.9 for AmigaOS</span> <span>(5.9MB)</span> <span class="downloaddate">27 Mar 2012</span></a></p>
+<p class="downloadmain downloadfirst"><a href="http://download.netsurf-browser.org/netsurf/releases/pre-built/amiga/netsurf-3.1.lha"><span>NetSurf 3.1 for AmigaOS</span> <span>(5.9MB)</span> <span class="downloaddate">26 Apr 2014</span></a></p>
 <!--<p class="downloadinstructions"><a href="/documentation/roinfo#GettingStartedInstallation">Installation instructions</a></p>-->
 <p class="preul">Requires:</p>
 <ul>
@@ -72,7 +72,7 @@
 </div>
 
 <div class="downloadlatestbox downloadlast">
-<p class="downloadmain"><a href="http://download.netsurf-browser.org/netsurf/releases/source/netsurf-2.9-src.tar.gz"><span>NetSurf 2.9 source code</span> <span>(2.5MB)</span> <span class="downloaddate">27 Mar 2012</span></a></p>
+<p class="downloadmain"><a href="http://download.netsurf-browser.org/netsurf/releases/source/netsurf-3.1-src.tar.gz"><span>NetSurf 3.1 source code</span> <span>(2.9MB)</span> <span class="downloaddate">26 Apr 2014</span></a></p>
 <p class="downloadinstructions"><a href="/downloads/source/#BuildInstructions">Build instructions</a></p>
 <p class="preul">Build NetSurf for:</p>
 <ul>
@@ -90,6 +90,13 @@
 
 <h2>Previous releases</h2>
 <dl>
+<dt>NetSurf 2.9</dt>
+<dd>
+<ul>
+<li><a href="http://download.netsurf-browser.org/netsurf/releases/pre-built/amiga/netsurf-2.9.lha">NetSurf 2.9 browser for AmigaOS 4</a> (27 Mar 2012)</li>
+<li><a href="http://download.netsurf-browser.org/netsurf/releases/source/netsurf-2.9-src.tar.gz">NetSurf 2.9 source code</a> (27 Mar 2012)</li>
+</ul>
+</dd>
 <dt>NetSurf 2.8</dt>
 <dd>
 <ul>
