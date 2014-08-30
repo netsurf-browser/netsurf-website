@@ -65,6 +65,8 @@
 <p>Most recent first:</p>
 
 <dl class="releases">
+<dt>LibCSS 0.4.0</dt>
+<dd><a href="http://download.netsurf-browser.org/libs/releases/libcss-0.4.0-src.tar.gz">Tarball</a> &ndash; <a href="#changes-0.4.0">Changes</a></dd>
 <dt>LibCSS 0.3.0</dt>
 <dd><a href="http://download.netsurf-browser.org/libs/releases/libcss-0.3.0-src.tar.gz">Tarball</a> &ndash; <a href="#changes-0.3.0">Changes</a></dd>
 <dt>LibCSS 0.2.0</dt>
@@ -84,6 +86,13 @@
 <h2>Changes</h2>
 
 <dl class="changes">
+<dt id="changes-0.4.0">LibCSS 0.4.0</dt>
+<dd><ul>
+<li>Added support for CSS3 overflow-x and overflow-y properties.</li>
+<li>Fix to !important handling with play-during property.</li>
+<li>Improved test coverage.</li>
+<li>API <a href="http://git.netsurf-browser.org/libcss.git/plain/docs/API-ABI-Changes">changes made</a>.</li>
+</ul></dd>
 <dt id="changes-0.3.0">LibCSS 0.3.0</dt>
 <dd><ul>
 <li>Added support for the writing-mode property.</li>
