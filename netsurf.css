@@ -981,9 +981,6 @@ dl.news > dd {
 .toolbarsprites + .toolbarsprites {
 	border-left: thin solid #bbb; }
 
-.toolbarsprites + p {
-	margin-top: 1em; }
-
 
 /*
  *  Progress page
