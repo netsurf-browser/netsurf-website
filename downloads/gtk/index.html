@@ -61,67 +61,55 @@
 </dl>
 </div>
 
-<p>NetSurf's GTK front end works on systems that provive a Unix-like environment, such as Linux, FreeBSD, NetBSD, Solaris and others. If your distribution packages NetSurf, you can use that. Otherwise you can download and build the source code.</p>
+<p>The Netsurf <a href="https://www.gtk.org/">GTK toolkit</a> front
+end is targeted at systems that provive a Unix-like environment, such
+as Linux, OpenBSD, FreeBSD, NetBSD, Solaris and similar.</p>
+
+<p>By default GTK version 3 is used but version 2 can be used if desired.</p>
+
+<p>Some operating systems include NetSurf such as 
+<a href="https://tracker.debian.org/pkg/netsurf">Debian packages</a>
+and <a href="https://openports.se/www/netsurf/browser">OpenBSD
+ports</a>. If these are up to date then they are probably the best to
+use.</p>
+
+<p>A <a href="https://github.com/flathub/org.netsurf_browser.NetSurf">flatpak</a> is available.</p>
+
+<p>If none of these options are suitable a build from source will be necessary.</p>
 
 <div class="downloadlatestouter">
-<div class="downloadlatest">
-<div class="downloadlatestbox downloadlast">
-<p class="downloadmain downloadfirst"><a href="http://download.netsurf-browser.org/netsurf/releases/source-full/netsurf-all-3.10.tar.gz"><span>NetSurf 3.10 source code</span> <span>(8.0MB)</span> <span class="downloaddate">24 May 2020</span></a></p>
-<p class="downloadinstructions"><a href="/downloads/source/#BuildInstructions">Build instructions</a></p>
-<p class="preul">Build NetSurf for:</p>
-<ul>
-<li>Linux</li>
-<li>Free/NetBSD</li>
-<li>Solaris</li>
-<li>RISC OS</li>
-<li>And more</li>
-</ul>
-</div>
-</div>
-<div class="arrow"></div>
+  <div class="downloadlatest">
+    <div class="downloadlatestbox downloadlast">
+      <p class="downloadmain downloadfirst"><a href="https://flathub.org/apps/details/org.netsurf_browser.NetSurf"><span>NetSurf on Flathub</span></a> <a href="https://flathub.org/repo/appstream/org.netsurf_browser.NetSurf.flatpakref"><span>Install</span></a> <span class="downloaddate">24 May 2020</span></p>
+      <p class="preul">Some of the distributions available for <a href="https://flatpak.org/setup/">flatpak</a>:</p>
+      <ul>
+	<li>Ubuntu</li>
+	<li>Fedora</li>
+	<li>Endless</li>
+	<li>ChromeOS</li>
+	<li>Redhat</li>
+      </ul>
+    </div>
+  </div>
+
+    <div class="downloadlatestbox downloadlast">
+      <p class="downloadmain"><a href="http://download.netsurf-browser.org/netsurf/releases/source-full/netsurf-all-3.10.tar.gz"><span>NetSurf 3.10 source code</span> <span>(8.5MB)</span> <span class="downloaddate">24 May 2020</span></a></p>
+      <p class="downloadinstructions"><a href="/downloads/source/#BuildInstructions">Build instructions</a></p>
+      <p class="preul">Build NetSurf for:</p>
+      <ul>
+	<li>Linux</li>
+	<li>Free/NetBSD</li>
+	<li>Solaris</li>
+	<li>RISC OS</li>
+	<li>And more</li>
+      </ul>
+    </div>
+  </div>  
+  <div class="arrow"></div>
 </div>
 
 <p>Check out the <a href="http://download.netsurf-browser.org/netsurf/releases/ChangeLog.txt">change log</a> to see what's changed since the last release.</p>
 
-<h2>Packages</h2>
-<p>We provide packages for installation of NetSurf releases on various systems.</p>
-
-<dl class="packagelist">
-<dt>NetSurf 2.7</dt>
-<dd>
-<ul>
-<li><a href="http://download.netsurf-browser.org/netsurf/releases/pre-built/debian/squeeze/netsurf-gtk_2.7-2_amd64.deb">Debian Squeeze AMD64 package</a></li>
-</ul>
-</dd>
-</dl>
-
-<!--h2>Externally Hosted Packages</h2>
-
-<p>NetSurf is available in some distributions' package repositories.</p>
-
-<dl>
-<dt>Debian</dt>
-<dd><ul>
-<li><a href="http://packages.debian.org/lenny/netsurf">Debian Lenny</a></li>
-<li><a href="http://packages.debian.org/sid/netsurf">Debian Sid</a></li>
-</ul></dd>
-<dt>Ubuntu</dt>
-<dd><ul>
-<li><a href="https://launchpad.net/ubuntu/hardy/+source/netsurf">Ubuntu 8.04 (Hardy)</a></li>
-</ul></dd>
-<dt>NetBSD Packages Collection (pkgsrc)</dt>
-<dd><ul>
-<li><a href="http://pkgsrc.se/wip/netsurf">NetBSD and others</a></li>
-</ul></dd>
-<dt>Slackware</dt>
-<dd><ul>
-<li><a href="http://www.slacky.eu/index.php?option=com_content&amp;task=view&amp;id=7785&amp;Itemid=65">Slacky - The Italian Slackware Community</a></li>
-</ul></dd>
-<dt>Puppy Linux</dt>
-<dd><ul>
-<li><a href="http://distro.ibiblio.org/pub/linux/distributions/puppylinux/pet_packages-4/">Puppy Linux</a></li>
-</ul></dd>
-</dl>-->
 
 <h2>Previous releases</h2>
 <dl>
@@ -249,13 +237,13 @@
 
 <h2>Framebuffer NetSurf</h2>
 
-<p>There are actually two versions of NetSurf available for Unix-like systems. In addition to the GTK front end, which is for normal desktop usage, there is a framebuffer front end for NetSurf which requires no windowing environment or GUI toolkits. It currently supports the Linux framebuffer and ABLE's framebuffer.</p>
+<p>There are actually two versions of NetSurf available for Unix-like systems. In addition to the GTK front end, which is for normal desktop usage, there is a framebuffer front end for NetSurf which requires no windowing environment or GUI toolkits. It currently supports SDLv1.</p>
 
 <p>Please obtain the <a href="/downloads/source/">latest source</a>, if you want to play with the framebuffer build.</p>
 
 
 <div class="footer">
-<p>Copyright 2003 - 2016 The NetSurf Developers</p>
+<p>Copyright 2003 - 2020 The NetSurf Developers</p>
 </div>
 
 </div>
