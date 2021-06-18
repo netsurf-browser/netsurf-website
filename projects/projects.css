@@ -72,10 +72,6 @@ ul ul {
 ul p {
 	margin: 0 1.8em 0.1em 1em; }
 
-strong {
-	color: #800;
-	font-weight: bold; }
-
 dl.instructions {
 	margin: 0 1.8em;
 	padding: 0; }
@@ -130,41 +126,24 @@ dl.changes {
 dl.changes > dd > ul {
 	margin: 0.2em 0 0.6em 0; }
 
-div.testimonial {
-	position: relative;
-	float: right;
-	font-family: Garamond, Times, serif;
-	background: #fdb;
-	margin: 1em;
-	padding: 0;
-	max-width: 33%; }
+div.notice {
+	width: 14cm;
+	border: 2px solid #500;
+	margin: 1.3em auto;
+}
 
-div.testimonial > div {
-	position: relative;
+div.notice h3:first-child {
 	margin: 0;
-	padding: 0.2em 0.2em; }
+	padding: 0.3em 0.5cm;
+	font-weight: bold;
+	background: #500;
+	color: #ffd;
+}
 
-div.testimonial > div > span {
-	position:absolute;
-	font-size: 400%;
-	left: 0.2em;
-	top: 0; }
-
-div.testimonial > div > p {
-	background: #ffd;
-	padding: 1em 1.3em; }
-
-div.testimonial > div > p + span {
-	float: right;
-	position: relative;
-	left: -0.2em;
-	top: -0.4em; }
-
-div.testimonial > p {
-	font-size: 90%;
-	text-align: right;
-	margin: 2em 0 0 0;
-	padding: 0; }
+div.notice p {
+	line-height: 1.4;
+	margin: 1em 0.5cm;
+}
 
 p.screenshot {
 	float: right;
