@@ -66,6 +66,8 @@
 <p>Most recent first:</p>
 
 <dl class="releases">
+<dt>LibCSS 0.9.3</dt>
+<dd><a href="https://download.netsurf-browser.org/libs/releases/libcss-0.9.3-src.tar.gz">Tarball</a> &ndash; <a href="#changes-0.9.3">Changes</a></dd>
 <dt>LibCSS 0.9.2</dt>
 <dd><a href="https://download.netsurf-browser.org/libs/releases/libcss-0.9.2-src.tar.gz">Tarball</a> &ndash; <a href="#changes-0.9.2">Changes</a></dd>
 <dt>LibCSS 0.9.1</dt>
@@ -105,6 +107,33 @@
 <h2>Changes</h2>
 
 <dl class="changes">
+<dt id="changes-0.9.3">LibCSS 0.9.3</dt>
+<dd><ul>
+<li>Added support for parsing `calc()`.</li>
+<li>Added support for `calc()` in `width` property.</li>
+<li>Added support for `row-gap` property.</li>
+<li>Added support for `gap` shorthand property.</li>
+<li>Added support for `column-gap` keyword and percentage values.</li>
+<li>Added support for `hwb()` colours.</li>
+<li>Added support for alpha in hex colours.</li>
+<li>Updated `rgb()` and `hsl()` handling to CSS Color Level 4.</li>
+<li>Map deprecated system colours to CSS Color Level 4 equivalents.</li>
+<li>Added new API for widths in device pixels.</li>
+<li>Added new API for border widths in device pixels.</li>
+<li>Added fixed point helpers for percentages and rounding.</li>
+<li>Fixed saturation in fixed point add and subtract.</li>
+<li>Fixed rounding in unit conversion.</li>
+<li>Fixed swapped `vh` and `vw` in unit conversion.</li>
+<li>Fixed cascade of inline styles.</li>
+<li>Fixed `flex` shorthand parsing.</li>
+<li>Fixed relative positioning with opposing offsets.</li>
+<li>Fixed named counters being dropped.</li>
+<li>Fixed `::first-letter` selection.</li>
+<li>Fixed lexing issues.</li>
+<li>Fixed crash on incomplete media lists.</li>
+<li>Improved parser error handling.</li>
+<li>Fixed bloom filter issues.</li>
+</ul></dd>
 <dt id="changes-0.9.2">LibCSS 0.9.2</dt>
 <dd><ul>
 <li>Added support for SVG `fill-opacity` property.</li>
