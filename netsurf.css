@@ -256,7 +256,7 @@ a.seemore, span.seemore {
 	font-weight: bold; }
 
 a.seemore:after, span.seemore:after {
-	content: " »"; }
+	content: " Â»"; }
 
 .onlycontent {
 	font-size: 104%;
